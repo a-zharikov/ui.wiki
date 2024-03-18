@@ -1,4 +1,4 @@
-## border
+## Border
 `@include border` - создает бордер у элемента.  
 #### SCSS
 ```scss
