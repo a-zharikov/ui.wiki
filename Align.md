@@ -1,5 +1,5 @@
 Предназначен для абсолютного `position: absolute;` выравнивания элементов.
-### Вызов
+## Вызов
 `@include center` - по центру;  
 `@include top_center` - вверху по центру;  
 `@include top_left` - вверху слево;  
@@ -9,13 +9,13 @@
 `@include bottom_right` - снизу справа;  
 `@include left_center` - слева по центру;  
 `@include right_center` - справа по центру.
-#### SCSS
+### SCSS
 ```scss
 .block {
   @include center;
 }
 ```
-#### CSS
+### CSS
 ```css
 .block {
   position: absolute;
