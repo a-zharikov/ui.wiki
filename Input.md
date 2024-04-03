@@ -1,3 +1,8 @@
+`.form` - класс родителя для формы.
+```html
+<form class="form" action="/">
+```
+
 ## Инпут с лейблом
 ```html
 <div class="form-row">
