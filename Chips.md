@@ -1,3 +1,14 @@
+```html
+<label class="chips large">
+  <input type="checkbox" name="chips">
+  <div class="chips-control">
+    <i class="icon">person</i>
+    <span>Chips text</span>
+    <i class="icon">close</i>
+  </div>
+</label>
+```
+
 ## Описание
 Чипсы состоят из элемента `label` с классом `.chips`.   
 `input type="checkbox"` - так же можно использовать `radio`, нужен для активного состояния **чипса**.  
