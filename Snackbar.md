@@ -8,7 +8,7 @@
 
 ## Цвета
 `primary` - синий  
-`secondary` - оранжевый  
+`waring` - оранжевый  
 `success` - зеленый  
 `danger` - красный  
 `caption` - светло серый  
